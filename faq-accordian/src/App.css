@@ -1,0 +1,76 @@
+body {
+  background-color: rgb(40, 38, 38);
+}
+
+.main-div {
+  background-color: rgb(40, 38, 38);
+  height: 100vh;
+  width: 100vw;
+}
+.esim-div h1 {
+  color: white;
+}
+.esim-div {
+  display: flex;
+  width: 80%;
+  flex-direction: column;
+  margin: auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.accordian-div {
+  width: 100%;
+  border: 1px solid white;
+  border-radius: 5px;
+  margin: 0.2rem 0;
+}
+
+.accordian-item {
+  border: 1px solid white;
+  border-radius: 5px;
+  background-color: rgb(40, 38, 38);
+  display: flex;
+  width: 100%;
+}
+
+.accordian-item p {
+  display: flex;
+  justify-content: start;
+  color: white;
+  padding: 0 2rem;
+  width: 80%;
+}
+
+/* .accordian-item:hover {
+  background-color: white;
+  color: inherit;
+  cursor: pointer;
+} */
+
+.accordian-item:hover .accordian-title {
+  color: black;
+  cursor: pointer;
+  background-color: white;
+}
+
+.accordian-item:hover {
+  background-color: white;
+  cursor: pointer;
+}
+
+.accordian-data {
+  transition: 3s ease-in-out;
+}
+.accordian-item .forward-icon {
+  width: 20%;
+}
+
+.accordian-data {
+  max-height: 160px;
+}
+
+.accordian-data p {
+  color: white;
+  padding: 0 2rem;
+}
